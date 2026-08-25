@@ -1,0 +1,13 @@
+{
+  "name": "kids-chores-functions",
+  "description": "Push notifications for Kids Chores",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "index.js",
+  "private": true,
+  "dependencies": {
+    "firebase-admin": "^13.0.0",
+    "firebase-functions": "^6.3.0"
+  }
+}

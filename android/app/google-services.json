@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "466752802036",
+    "project_id": "kidschores-family-app",
+    "storage_bucket": "kidschores-family-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:466752802036:android:d66c26b4c2fb4521eb62a1",
+        "android_client_info": {
+          "package_name": "com.example.kids_chores"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgY2sDOFMXY1on7-VFZwo0i4G31Zl08ZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
